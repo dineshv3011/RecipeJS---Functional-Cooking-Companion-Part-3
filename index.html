@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecipeJS App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🍽 RecipeJS Interactive</h1>
+
+  <div class="controls">
+    <h2>Filters</h2>
+    <button data-filter="ALL">All</button>
+    <button data-filter="EASY">Easy</button>
+    <button data-filter="MEDIUM">Medium</button>
+    <button data-filter="HARD">Hard</button>
+    <button data-filter="QUICK">Quick (&lt;30 mins)</button>
+
+    <h2>Sort</h2>
+    <button data-sort="NAME">Name (A–Z)</button>
+    <button data-sort="TIME">Time (Fastest)</button>
+  </div>
+
+  <div id="recipeList" class="recipes"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
